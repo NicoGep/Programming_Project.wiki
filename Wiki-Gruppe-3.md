@@ -1,0 +1,15 @@
+**Feedback zu den simple prototypes:**
+* File: „Aufgabe 1 für Gruppe 3“ enthält keine Recherche, sondern nur eine Annahme: „Wanderführer könnten von Online-Angeboten abgelöst werden“. [Bessere Recherche z.B. in der Wanderstudie 2010 hätte ergeben, dass Spaß und Geselligkeit besonders in der jüngeren Zielgruppe ein verbreitetes Motiv zum Wandern sind, d.h. Wandern in Gruppen hat Aspekte, die nicht alle durch eine App kompensiert werden können.] Schöne Ideensammlung (nicht klar, zu wessen simple prototype das Dokument gehört. Gute Idee, ausbaufähig: _Live-Streaming-Angebot für alte oder kranke oder faule Menschen, die nicht die Möglichkeit haben, Wandern zu gehen_.
+* (Veronika) Simple prototype „Wandero“: Fotos von den Screens eines Papierprototypen, sehr schön gemacht mit 18 Screens. 
+Home-Screen mit Inhaltsbereichen Wandergruppe, intelligente Karte, QR-Code-Scanner, Blog und Notfallknopf. Zuerst Login bzw. Registrierung, dann Auswahl Wandertypus „klassik“/“innovativ“. Unter Wandergruppe können sich zwei fremde Teilnehmer mit einem Wanderführer vernetzen und ggf. ihren Standort teilen. Die intelligente Karte warnt vor gefährlichen Wegen und bietet Routingalternativen bzw. nahendem Unwetter und zeigt die nächste Schutzhütte. Mit dem Scanner kann man Sehenswertes wie z.B. Rittersteine unterwegs einscannen und bekommt eine Multimediaerklärung dazu. Unter Blog können Wanderer Lob äußern oder gefährliche Wege melden. Mit dem Notfallknopf kann sich ein einzelner Wanderer bei der Gruppe melden, wenn er von der Gruppe getrennt wurde. Ggf. so auch Notruf absetzen. Viel Leistung für einen simple prototype und konsequent aus Nutzersicht gestaltet!Insgesamt werd en damit 4 Szenarios verdeutlicht: a) Wandergruppe finden/informieren, b) Routing mit Echtzeitinfos, c) QR-Codes scannen, d) Chatfunktion
+
+
+
+
+**Feedback zum integrated prototype:**
+
+
+
+**Anregung für den weiteren Projektverlauf (ab 27.5.):**
+Ideen ausbauen wie z.B. "Angebot für alte oder kranke oder faule Menschen, die nicht die Möglichkeit haben, Wandern zu gehen" (barrierefrei wandern? wie kann der Wanderführer Alten/Kranken/Quarantänierten das Wandererlebnis vermitteln? Gerne auch mal um die Ecke denken: wir wissen alle, was wandern ist, aber wie bringt man das an Kulturen rüber, die nicht wissen, was "wandern" ist? Wie kann die Wanderführerin einer Reisegruppe aus einer chinesischen Megacity das Wandern "beibringen"? (Design thinking for extreme users - Denkfrage: wie sieht die Wanderapp für eine außerirdische Lebensform aus, die eben in Hauenstein gelandet ist? ;-)) ). Und ganz praktisch: im Wald sind nicht nur Wanderer unterwegs, auch MTB, Pilzsucher, Beerensammler, Waldarbeiter, Waldbesitzer-SUVs, Hundeausführer, etc. - tun wir so, als wäre der Wald leer und nur zum Wandern da?
+Wrinnerung: wir hatten ja im Call schon darüber gesprochen es muß später nicht alles ausprogrammiert werden, was im Prototypen enthalten ist, der Prototyp darf das big picture zeigen, codiert wird später natürlich nur ein kleiner Teil davon.
