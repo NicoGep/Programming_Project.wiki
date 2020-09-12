@@ -1,1 +1,1 @@
-Um zur Dokumentation der Entwicklungsphase zu gelangen, klicken Sie bitte [hier](https://bip315-my.sharepoint.com/:o:/g/personal/philipp_fenesan_studmail_hwg-lu_de_ext__bip315_onmicrosoft_com/ErZM1qsZARNIidqZxQbFt3QBauiwxmHDDctUILmEIZmb6Q?e=Oh1uvN).
+Um zur Dokumentation der Entwicklungsphase zu gelangen, klicken Sie bitte [hier](https://bip315-my.sharepoint.com/:o:/g/personal/philipp_fenesan_studmail_hwg-lu_de_ext__bip315_onmicrosoft_com/ErZM1qsZARNIidqZxQbFt3QBk4fEoreV8BLG_FUtX05dIg?e=hht2ZC).
